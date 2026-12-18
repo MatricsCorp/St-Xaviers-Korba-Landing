@@ -146,6 +146,8 @@ p { margin: 0; }
 .mobile-menu a { padding: 12px 14px; }
 
 .hero__copy { position: relative; z-index: 5; margin: 58px 0 0 56px; padding: 40px 44px 44px; max-width: 592px; border-radius: var(--radius-lg); }
+/* fully clear: keep only the glass edge, no sheen */
+.hero__copy::after { display: none; }
 .hero__copy h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(38px, 4vw, 58px); line-height: 1.04; letter-spacing: -.01em; text-shadow: 0 4px 30px rgba(0,10,30,.55); }
 .hero__tagline { margin-top: 22px; font-size: clamp(19px, 1.75vw, 26px); font-weight: 500; color: #f1f5fb; }
 .hero__lead { margin-top: 16px; max-width: 430px; font-size: 16.5px; line-height: 1.6; color: #d4dfec; }
