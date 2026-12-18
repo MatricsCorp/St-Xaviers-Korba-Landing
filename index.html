@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>St. Xavier's Public School, Korba | Every Child is a World of Possibilities</title>
+<meta name="description" content="Design demo by Matrics Corporation: a home page concept for St. Xavier's Public School, Korba. CBSE school, Nursery to Class 12.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#04102a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/campus-night.webp">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body id="top">
+
+<a class="skip" href="#main">Skip to content</a>
+<div class="demo-strip">Design demo by Matrics Corporation, for discussion. Not the school's official website.</div>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="hero__orbs" aria-hidden="true">
+    <span class="orb orb--pink float"></span>
+    <span class="orb orb--blue float"></span>
+    <span class="orb orb--gold float"></span>
+    <span class="orb orb--violet float"></span>
+  </div>
+
+  <img class="hero__campus" src="assets/img/campus-night.webp" srcset="assets/img/campus-night-sm.webp 960w, assets/img/campus-night.webp 1920w" sizes="100vw" alt="The proposed St. Xavier's building at night, with classroom windows lit">
+  <div class="hero__shade" aria-hidden="true"></div>
+
+  <svg class="hero__streaks" aria-hidden="true" viewBox="0 0 1440 260" preserveAspectRatio="none">
+    <defs>
+      <linearGradient id="g-gold" x1="0" x2="1"><stop offset="0" stop-color="#f5b83d" stop-opacity="0"/><stop offset=".35" stop-color="#f5b83d"/><stop offset="1" stop-color="#ffdf8a" stop-opacity=".1"/></linearGradient>
+      <linearGradient id="g-blue" x1="1" x2="0"><stop offset="0" stop-color="#3fb4ff" stop-opacity="0"/><stop offset=".35" stop-color="#4fc3ff"/><stop offset="1" stop-color="#a77bff" stop-opacity=".1"/></linearGradient>
+      <filter id="glow" x="-10%" y="-50%" width="120%" height="200%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    </defs>
+    <path d="M-20 138 C 300 214, 560 196, 900 186 S 1300 150, 1460 220" fill="none" stroke="url(#g-gold)" stroke-width="2.5" opacity=".9" filter="url(#glow)"/>
+    <path class="streak" d="M-20 138 C 300 214, 560 196, 900 186 S 1300 150, 1460 220" fill="none" stroke="#ffe3a0" stroke-width="3" filter="url(#glow)"/>
+    <path d="M1460 108 C 1180 204, 900 206, 560 192 S 140 165, -20 226" fill="none" stroke="url(#g-blue)" stroke-width="2.5" opacity=".9" filter="url(#glow)"/>
+    <path class="streak streak--late" d="M1460 108 C 1180 204, 900 206, 560 192 S 140 165, -20 226" fill="none" stroke="#bfe8ff" stroke-width="3" filter="url(#glow)"/>
+  </svg>
+
+  <nav class="nav glass-frost" aria-label="Main">
+    <a class="brand" href="#top" aria-label="St. Xavier's Public School, Korba, home">
+      <svg class="crest" viewBox="0 0 100 116" aria-hidden="true">
+        <path d="M50 4 L92 15 V52 C92 79 73 95 50 106 C27 95 8 79 8 52 V15 Z" fill="#0d2a4f" stroke="#f5c451" stroke-width="5"/>
+        <text x="50" y="66" text-anchor="middle" font-family="Playfair Display, serif" font-weight="700" font-size="34" fill="#f5c451">SX</text>
+      </svg>
+      <span class="brand__text"><span class="brand__name">St. Xavier's</span><span class="brand__place">PUBLIC SCHOOL, KORBA</span></span>
+    </a>
+    <div class="nav__links">
+      <a href="#top" aria-current="page" class="is-active">Home</a>
+      <a href="#about">About</a>
+      <a href="#academics">Academics</a>
+      <a href="#campus">Campus</a>
+      <a class="wide-only" href="#campus">Activities</a>
+      <a class="wide-only" href="#alumni">Alumni</a>
+      <a href="#admissions">Admissions</a>
+    </div>
+    <div class="nav__actions">
+      <a class="btn-clear btn-sm nav__portal" href="#smart-school">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg>Parent Portal</a>
+      <a class="btn-gold btn-sm" href="#admissions">Enquiry
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <button class="nav__menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    </div>
+  </nav>
+  <div class="mobile-menu glass-frost" id="mobile-menu" hidden>
+    <a href="#top">Home</a><a href="#about">About</a><a href="#academics">Academics</a><a href="#campus">Campus</a>
+    <a href="#smart-school">Smart School</a><a href="#alumni">Alumni</a><a href="#admissions">Admissions and enquiry</a><a href="#smart-school">Parent Portal</a>
+  </div>
+
+  <section class="hero__copy glass-clear" aria-labelledby="hero-title">
+    <p class="kicker"><span class="kicker__line" aria-hidden="true"></span>SILVER JUBILEE · 2001 – 2026</p>
+    <h1 id="hero-title">Every Child is a <span class="nowrap-line">World of <span class="gold">Possibilities.</span></span></h1>
+    <p class="hero__tagline">Discover. Imagine. Express. Become.</p>
+    <p class="hero__lead">At St. Xavier's, we nurture talent, ignite curiosity and create a future full of opportunities.</p>
+    <div class="hero__ctas">
+      <a class="btn-gold" href="#about">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg>Explore Our School
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <a class="btn-clear" href="#campus">
+        <svg class="play" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M10 8.2 16 12l-6 3.8z"/></svg>Virtual Campus Tour</a>
+    </div>
+  </section>
+
+  <div class="hero__scene" aria-hidden="true">
+    <div class="stage-glow glow"></div>
+    <div class="stage"></div>
+    <div class="reflection"><img src="assets/img/burst-sm.webp" alt=""></div>
+    <img class="burst" src="assets/img/burst.webp" srcset="assets/img/burst-sm.webp 820w, assets/img/burst.webp 1500w" sizes="(max-width: 860px) 118vw, 57vw" alt="">
+    <svg class="burst__crest" viewBox="0 0 100 116">
+      <path d="M50 4 L92 15 V52 C92 79 73 95 50 106 C27 95 8 79 8 52 V15 Z" fill="#0d2a4f" stroke="#f5c451" stroke-width="4"/>
+      <path d="M50 14 L83 23 V52 C83 73 68 86 50 95 C32 86 17 73 17 52 V23 Z" fill="none" stroke="#f5c451" stroke-width="1.5" opacity=".7"/>
+      <text x="50" y="66" text-anchor="middle" font-family="Playfair Display, serif" font-weight="700" font-size="34" fill="#f5c451">SX</text>
+    </svg>
+    <span class="twinkle" style="left:18%;top:22%;--c:#ffe6a3;--g:#ffd36b"></span>
+    <span class="twinkle" style="left:30%;top:9%;--c:#9fe3ff;--g:#6fd0ff;animation-delay:-1.1s"></span>
+    <span class="twinkle" style="left:70%;top:14%;--c:#ffd0f0;--g:#ff8fd6;animation-delay:-2.2s"></span>
+    <span class="twinkle" style="left:84%;top:40%;--c:#ffe6a3;--g:#ffd36b;animation-delay:-.6s"></span>
+    <span class="twinkle" style="left:63%;top:58%;--c:#b9f3ff;--g:#6fd0ff;animation-delay:-2.8s"></span>
+  </div>
+
+  <div class="hero__stat glass-clear">
+    <div class="hero__stat-top">
+      <span class="hero__years"><span data-count="25">25</span>+</span>
+      <svg viewBox="0 0 32 40" width="30" height="38" aria-hidden="true" class="laurel"><path d="M8 38C10 26 17 14 28 4"/><path d="M14 24c-5 0-8-2-9-6 5-1 8 1 9 6Z"/><path d="M18 17c-4-2-6-5-5-9 4 1 6 4 5 9Z"/><path d="M17 20c4-3 8-3 11 0-4 3-8 3-11 0Z"/><path d="M21 12c3-4 6-5 9-4-2 4-5 5-9 4Z"/><path d="M11 31c-5 1-8-1-10-4 5-2 8-1 10 4Z"/></svg>
+    </div>
+    <span class="hero__stat-label">Years of<br>Excellence</span>
+  </div>
+
+  <div class="hero__pillars" role="list" aria-label="What St. Xavier's stands for">
+    <a role="listitem" class="pill glass-clear" href="#pillar-academic">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>
+      <span>Academic Excellence</span></a>
+    <a role="listitem" class="pill glass-clear" href="#pillar-sports">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+      <span>Sports &amp; Performing Arts</span></a>
+    <a role="listitem" class="pill glass-clear" href="#pillar-innovation">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
+      <span>Innovation &amp; Technology</span></a>
+    <a role="listitem" class="pill glass-clear" href="#pillar-holistic">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      <span>Holistic Development</span></a>
+    <a role="listitem" class="pill glass-clear" href="#alumni">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></svg>
+      <span>A Strong Alumni Network</span></a>
+  </div>
+
+  <a class="hero__scroll" href="#about">
+    <svg class="bob" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="6"/><path d="M12 6v4"/></svg>Scroll to Explore</a>
+</header>
+
+<main id="main">
+
+<!-- ============ ABOUT ============ -->
+<section class="section about" id="about" aria-labelledby="about-title">
+  <span class="orb orb--blue orb--section-a" aria-hidden="true"></span>
+  <div class="wrap about__grid">
+    <div>
+      <p class="kicker"><span class="kicker__line" aria-hidden="true"></span>25 YEARS IN KORBA</p>
+      <h2 id="about-title">Nursery to Class 12, on one campus</h2>
+      <p class="lead">Since 2001, St. Xavier's has grown into a CBSE school where 1,800 students learn with 90 teachers, from their first day in Nursery to their board exams in Class 12.</p>
+      <p class="muted">A school day here runs on care and routine: the morning assembly, a class teacher who knows every name, and parents who hear how the day went.</p>
+    </div>
+    <dl class="facts">
+      <div class="fact glass-clear"><dt>Year founded</dt><dd>2001</dd></div>
+      <div class="fact glass-clear"><dt>Students</dt><dd>1,800</dd></div>
+      <div class="fact glass-clear"><dt>Teachers</dt><dd>90</dd></div>
+      <div class="fact glass-clear"><dt>Classrooms</dt><dd>62</dd></div>
+      <div class="fact glass-clear"><dt>Laboratories</dt><dd>7</dd></div>
+      <div class="fact glass-clear"><dt>CBSE affiliation</dt><dd class="fact--small">3330048</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============ ACADEMICS / PILLARS ============ -->
+<section class="section pillars" id="academics" aria-labelledby="pillars-title">
+  <span class="orb orb--pink orb--section-b" aria-hidden="true"></span>
+  <div class="wrap">
+    <p class="kicker"><span class="kicker__line" aria-hidden="true"></span>WHERE POSSIBILITIES BEGIN</p>
+    <h2 id="pillars-title">Five ways every child grows here</h2>
+    <div class="pillar-grid">
+      <article class="pillar glass-clear" id="pillar-academic">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>
+        <h3>Academic Excellence</h3>
+        <p>CBSE learning from Nursery to Class 12, with Science, Commerce and Humanities in the senior school.</p>
+        <ul class="chips"><li>Mathematics</li><li>Biology</li><li>Commerce</li><li>Humanities</li><li>Computer Science</li></ul>
+      </article>
+      <article class="pillar glass-clear" id="pillar-sports">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+        <h3>Sports &amp; Performing Arts</h3>
+        <p>Courts, fields and a stage where students train, compete and perform all through the year.</p>
+        <ul class="chips"><li>Basketball</li><li>Football</li><li>Athletics</li><li>Kathak</li><li>Dance</li><li>Music</li></ul>
+      </article>
+      <article class="pillar glass-clear" id="pillar-innovation">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
+        <h3>Innovation &amp; Technology</h3>
+        <p>Science and computer laboratories, and a school app that keeps every parent informed.</p>
+        <ul class="chips"><li>Science labs</li><li>Computer lab</li><li>School app</li></ul>
+      </article>
+      <article class="pillar glass-clear" id="pillar-holistic">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        <h3>Holistic Development</h3>
+        <p>Assemblies, clubs, art and service that build confidence, kindness and responsibility.</p>
+        <ul class="chips"><li>Clubs</li><li>Painting</li><li>Assemblies</li><li>Service</li></ul>
+      </article>
+      <article class="pillar glass-clear" id="alumni">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></svg>
+        <h3>A Strong Alumni Network</h3>
+        <p>Twenty-five years of Xaverians, ready to come back, mentor and guide the next batch.</p>
+        <ul class="chips"><li>Mentoring</li><li>Reunions</li><li>Career talks</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CAMPUS LIFE ============ -->
+<section class="section campus" id="campus" aria-labelledby="campus-title">
+  <span class="orb orb--gold orb--section-c" aria-hidden="true"></span>
+  <div class="wrap campus__grid">
+    <div class="campus__copy">
+      <p class="kicker"><span class="kicker__line" aria-hidden="true"></span>CAMPUS LIFE</p>
+      <h2 id="campus-title">A day full of courts, labs and fields</h2>
+      <p class="lead">Take a short tour of the places where students spend their day.</p>
+      <div class="tabs" role="tablist" aria-label="Choose a place">
+        <button class="tab is-active" role="tab" aria-selected="true" data-time="0">Basketball court</button>
+        <button class="tab" role="tab" aria-selected="false" data-time="4.6">Science lab</button>
+        <button class="tab" role="tab" aria-selected="false" data-time="10.75">Football ground</button>
+      </div>
+      <p class="note">Sample clips made for this design. The live site will show the school's own videos, filmed with permission.</p>
+    </div>
+    <figure class="video-frame glass-clear">
+      <video id="campus-video" src="assets/video/campus-life.mp4" poster="assets/img/campus-life-poster.jpg" muted loop playsinline preload="metadata" aria-label="Students playing basketball, doing a chemistry experiment and playing football"></video>
+      <button class="video-toggle btn-clear btn-sm" type="button" aria-pressed="false">Pause</button>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ SMART SCHOOL ============ -->
+<section class="section smart" id="smart-school" aria-labelledby="smart-title">
+  <span class="orb orb--violet orb--section-d" aria-hidden="true"></span>
+  <div class="wrap smart__grid">
+    <div>
+      <p class="kicker"><span class="kicker__line" aria-hidden="true"></span>SMART SCHOOL</p>
+      <h2 id="smart-title">Every lit window is a class at work</h2>
+      <p class="lead">Teachers mark attendance on their phones each morning. The principal sees every class at a glance, and parents get the day's update in Hindi or English.</p>
+      <ol class="day">
+        <li><span class="day__time">8:00</span><span><strong>Morning bell.</strong> Attendance is marked and each window lights up.</span></li>
+        <li><span class="day__time">8:40</span><span><strong>First period.</strong> Homework and notes reach every parent.</span></li>
+        <li><span class="day__time">10:30</span><span><strong>School office.</strong> Fees and receipts from one counter.</span></li>
+        <li><span class="day__time">12:00</span><span><strong>Exam hall.</strong> Marks go in once. Report cards come out ready.</span></li>
+        <li><span class="day__time">2:00</span><span><strong>Home time.</strong> Parents see how the day went.</span></li>
+      </ol>
+    </div>
+    <div class="smart__devices">
+      <div class="dash glass-clear" aria-label="Principal's dashboard, sample data">
+        <div class="dash__head"><span>Today</span><span class="tag">Sample data</span></div>
+        <p class="dash__big"><strong>46</strong> of 50 classes marked</p>
+        <div class="windows" aria-hidden="true"></div>
+        <p class="dash__sub">Not marked yet</p>
+        <ul class="dash__list">
+          <li><span>Class 12 Computer</span><span>Lab period</span></li>
+          <li><span>Class 9 B</span><span>Teacher on leave</span></li>
+          <li><span>Class 7 A</span><span>No entry yet</span></li>
+          <li><span>Class 4 D</span><span>No entry yet</span></li>
+        </ul>
+      </div>
+      <div class="phone" aria-label="Parent app, sample data">
+        <div class="phone__screen">
+          <p class="phone__hello">Good morning</p>
+          <p class="phone__child">Ananya, Class 7 B</p>
+          <div class="phone__card phone__card--gold"><strong>In class today</strong><span>Marked present at 8:06 am</span></div>
+          <div class="phone__card"><strong>2 homework tasks</strong><span>Maths exercise 7.2, Hindi reading</span></div>
+          <div class="phone__card"><strong>Fees paid for December</strong><span>Receipt saved here</span></div>
+          <div class="phone__card"><strong>Message from class teacher</strong><span lang="hi">कल पेंटिंग के लिए रंग साथ भेजें।</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ADMISSIONS ============ -->
+<section class="section admissions" id="admissions" aria-labelledby="adm-title">
+  <span class="orb orb--blue orb--section-e" aria-hidden="true"></span>
+  <div class="wrap admissions__grid">
+    <div>
+      <p class="kicker"><span class="kicker__line" aria-hidden="true"></span>ADMISSIONS</p>
+      <h2 id="adm-title">Come and see the lights on</h2>
+      <p class="lead">Book a visit, meet the teachers and see the classrooms for yourself.</p>
+      <ol class="steps">
+        <li><span class="steps__n">1</span>Send an enquiry</li>
+        <li><span class="steps__n">2</span>Visit the campus</li>
+        <li><span class="steps__n">3</span>Complete the admission form</li>
+        <li><span class="steps__n">4</span>Welcome to St. Xavier's</li>
+      </ol>
+    </div>
+    <form class="enquiry glass-clear" novalidate>
+      <h3>Ask about admission</h3>
+      <div class="field"><label for="f-parent">Parent's name</label><input id="f-parent" name="parent" autocomplete="name" required></div>
+      <div class="field"><label for="f-phone">Mobile number</label><input id="f-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" pattern="[0-9]{10}" placeholder="10 digits" required></div>
+      <div class="field-row">
+        <div class="field"><label for="f-child">Child's name</label><input id="f-child" name="child" required></div>
+        <div class="field"><label for="f-class">Class</label>
+          <select id="f-class" name="class" required>
+            <option value="">Choose</option><option>Nursery</option><option>LKG</option><option>UKG</option>
+            <option>Class 1</option><option>Class 2</option><option>Class 3</option><option>Class 4</option><option>Class 5</option>
+            <option>Class 6</option><option>Class 7</option><option>Class 8</option><option>Class 9</option><option>Class 11</option>
+          </select></div>
+      </div>
+      <button class="btn-gold btn-full" type="submit">Send enquiry</button>
+      <p class="form-msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div class="footer__brand">
+      <a class="brand" href="#top" aria-label="Back to top">
+        <svg class="crest" viewBox="0 0 100 116" aria-hidden="true"><path d="M50 4 L92 15 V52 C92 79 73 95 50 106 C27 95 8 79 8 52 V15 Z" fill="#0d2a4f" stroke="#f5c451" stroke-width="5"/><text x="50" y="66" text-anchor="middle" font-family="Playfair Display, serif" font-weight="700" font-size="34" fill="#f5c451">SX</text></svg>
+        <span class="brand__text"><span class="brand__name">St. Xavier's</span><span class="brand__place">PUBLIC SCHOOL, KORBA</span></span>
+      </a>
+      <p class="muted">Ward No. 32, ITI Rampur, Korba, Chhattisgarh 495677</p>
+    </div>
+    <nav aria-label="School"><h4>School</h4><a href="#about">About</a><a href="#academics">Academics</a><a href="#campus">Campus life</a><a href="#admissions">Admissions</a></nav>
+    <nav aria-label="Parents"><h4>Parents</h4><a href="#smart-school">Parent Portal</a><a href="#smart-school">Circulars</a><a href="#smart-school">Fee payment</a></nav>
+    <nav aria-label="Information"><h4>Information</h4><a href="#">Mandatory public disclosure</a><a href="#">Careers</a><a href="#admissions">Contact</a></nav>
+  </div>
+  <p class="footer__demo">Design demo by Matrics Corporation. Figures, names and clips are samples. This is not the school's official website.</p>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
