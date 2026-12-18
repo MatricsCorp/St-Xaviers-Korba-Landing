@@ -185,6 +185,15 @@ p { margin: 0; }
 .hero__copy p, .hero__stat, .pill, .hero .btn-clear { text-shadow: 0 2px 14px rgba(2,10,30,.7); }
 .hero .btn-clear .play, .pill svg { filter: drop-shadow(0 2px 8px rgba(2,10,30,.6)); }
 
+/* top menu bar: fully clear, no edges */
+.hero .nav.glass-frost, .hero .mobile-menu.glass-frost { background: transparent; backdrop-filter: none; -webkit-backdrop-filter: none; box-shadow: none; }
+.hero .nav.glass-frost::before, .hero .nav.glass-frost::after,
+.hero .mobile-menu.glass-frost::before, .hero .mobile-menu.glass-frost::after { display: none; }
+.nav .brand, .nav__links a, .mobile-menu a { text-shadow: 0 2px 12px rgba(2,10,30,.75); }
+.nav .crest { filter: drop-shadow(0 2px 8px rgba(2,10,30,.6)); }
+.nav__menu { border: 0; }
+.nav__menu:hover { background: rgba(255,255,255,.07); }
+
 /* ---------- sections ---------- */
 .section { position: relative; overflow: hidden; padding: 120px 0; }
 .about { background: linear-gradient(180deg, #101a30 0%, #0a1f47 100%); }
