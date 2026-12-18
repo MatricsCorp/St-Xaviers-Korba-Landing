@@ -16,8 +16,8 @@ A home page concept for St. Xavier's Public School, Korba, made by **Matrics Cor
 
 ## Two colour themes
 
-- **Night blue** (default): `index.html`
-- **Xavier green**: `index.html?theme=green`, in the school's own bottle green and mustard gold
+- **Xavier green** (default): `index.html`, in the school's own bottle green and mustard gold
+- **Night blue**: `index.html?theme=blue`
 
 The strip at the top of the page has a switch between the two. The green theme is a set of overrides at the end of `assets/css/style.css`, plus a green-graded copy of the campus render (`assets/img/campus-night-green.webp`).
 

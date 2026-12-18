@@ -348,7 +348,7 @@ html:not([data-theme="green"]) [data-theme-link="blue"], [data-theme="green"] [d
 
 
 /* =========================================================
-   Xavier green theme  (open the page with ?theme=green)
+   Xavier green theme  (the default; open with ?theme=blue for night blue)
    School colours: bottle green and mustard gold
    ========================================================= */
 [data-theme="green"] {
