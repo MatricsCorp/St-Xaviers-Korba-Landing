@@ -14,6 +14,13 @@ A home page concept for St. Xavier's Public School, Korba, made by **Matrics Cor
 6. **Admissions:** four steps and an enquiry form. In this demo the form sends nothing.
 7. **Footer.**
 
+## Two colour themes
+
+- **Night blue** (default): `index.html`
+- **Xavier green**: `index.html?theme=green`, in the school's own bottle green and mustard gold
+
+The strip at the top of the page has a switch between the two. The green theme is a set of overrides at the end of `assets/css/style.css`, plus a green-graded copy of the campus render (`assets/img/campus-night-green.webp`).
+
 ## Run it
 
 No build step. Open `index.html` in a browser, or serve the folder:
@@ -49,6 +56,7 @@ assets/css/style.css
 assets/js/main.js
 assets/img/campus-night.webp      night render of the proposed building (Matrics Corporation, Blender)
 assets/img/campus-night-sm.webp   smaller copy for phones
+assets/img/campus-night-green*.webp  green-graded copies for the Xavier green theme
 assets/img/burst.webp             "world of possibilities" artwork
 assets/img/burst-sm.webp          smaller copy for phones
 assets/img/campus-life-poster.jpg first frame of the campus video

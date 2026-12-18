@@ -45,7 +45,11 @@ p { margin: 0; }
 .skip { position: absolute; left: -999px; top: 8px; z-index: 50; background: var(--gold); color: #1a1200; padding: 10px 16px; border-radius: 10px; font-weight: 700; }
 .skip:focus { left: 12px; }
 
-.demo-strip { position: relative; z-index: 10; background: rgba(3,12,24,.85); color: #c9d6e6; font-size: 12px; text-align: center; padding: 6px 16px; }
+.demo-strip { position: relative; z-index: 10; background: rgba(3,12,24,.85); color: #c9d6e6; font-size: 12px; text-align: center; padding: 6px 16px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px 18px; }
+.theme-switch { display: inline-flex; gap: 4px; padding: 2px; border-radius: 999px; background: rgba(255,255,255,.08); }
+.theme-switch a { padding: 3px 10px; border-radius: 999px; color: #c9d6e6; font-weight: 600; }
+.theme-switch a:hover { color: #fff; }
+html:not([data-theme="green"]) [data-theme-link="blue"], [data-theme="green"] [data-theme-link="green"] { background: rgba(255,255,255,.16); color: #fff; }
 
 .kicker { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; font-size: 13px; font-weight: 600; letter-spacing: .2em; color: var(--gold); }
 .kicker__line { width: 56px; height: 2px; background: linear-gradient(90deg, #f5b83d, rgba(245,184,61,.2)); }
@@ -125,7 +129,8 @@ p { margin: 0; }
   background: linear-gradient(180deg, #04102a 0%, #0a1f47 38%, #15306a 58%, #263f80 70%, #101a30 100%);
 }
 .hero__orbs { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
-.hero__campus { position: absolute; z-index: 1; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 62% 100%; pointer-events: none; }
+.hero__campus { position: absolute; z-index: 1; inset: 0; background: url(../img/campus-night.webp) 62% 100% / cover no-repeat; pointer-events: none; }
+@media (max-width: 960px) { .hero__campus { background-image: url(../img/campus-night-sm.webp); } }
 .hero__shade { position: absolute; z-index: 2; left: 0; right: 0; bottom: 0; height: 300px; background: linear-gradient(180deg, rgba(16,26,48,0) 0%, rgba(16,26,48,.55) 45%, rgba(16,26,48,.92) 82%, #101a30 100%); pointer-events: none; }
 .hero__streaks { position: absolute; z-index: 3; left: 0; bottom: 92px; width: 100%; height: 260px; pointer-events: none; }
 
@@ -315,7 +320,7 @@ p { margin: 0; }
   .hero__copy { margin: 28px 12px 0; padding: 28px 22px 30px; }
   .hero__ctas { flex-direction: column; align-items: stretch; }
   .hero__scene { position: relative; left: auto; top: auto; width: 118%; margin: 10px 0 0 -9%; }
-  .hero__campus { position: relative; inset: auto; height: 300px; margin-top: -210px; object-position: 70% 100%;
+  .hero__campus { position: relative; inset: auto; height: 300px; margin-top: -210px; background-position: 70% 100%;
     -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 28%, #000 62%, transparent 100%);
             mask-image: linear-gradient(180deg, transparent 0%, #000 28%, #000 62%, transparent 100%); }
   .hero__shade { height: 220px; }
@@ -340,3 +345,76 @@ p { margin: 0; }
   .brand__name { font-size: 22px; }
   .brand__place { font-size: 10.5px; }
 }
+
+
+/* =========================================================
+   Xavier green theme  (open the page with ?theme=green)
+   School colours: bottle green and mustard gold
+   ========================================================= */
+[data-theme="green"] {
+  --night-0: #03120c; --night-1: #072a1c; --night-2: #0e3d29;
+  --ink-soft: #e2efe7; --ink-muted: #bcd3c5;
+  --gold: #e8c25a; --gold-deep: #c99a2e;
+}
+[data-theme="green"] body { background: #03120c; }
+[data-theme="green"] .demo-strip { background: rgba(2,12,8,.88); color: #c9dccf; }
+[data-theme="green"] .theme-switch a { color: #c9dccf; }
+[data-theme="green"] [data-theme-link="green"] { color: #fff; }
+
+/* hero */
+[data-theme="green"] .hero { background: linear-gradient(180deg, #03120c 0%, #072a1c 38%, #0f4a31 58%, #1b5a3b 70%, #0a1d14 100%); }
+[data-theme="green"] .hero__campus { background-image: url(../img/campus-night-green.webp); }
+@media (max-width: 960px) { [data-theme="green"] .hero__campus { background-image: url(../img/campus-night-green-sm.webp); } }
+[data-theme="green"] .hero__shade { background: linear-gradient(180deg, rgba(10,29,20,0) 0%, rgba(10,29,20,.55) 45%, rgba(10,29,20,.92) 82%, #0a1d14 100%); }
+[data-theme="green"] .orb--pink { background: radial-gradient(circle at 35% 35%, #34d39a, #0f7a55 60%, transparent 72%); opacity: .5; }
+[data-theme="green"] .orb--blue { background: radial-gradient(circle at 40% 40%, #3fd6c6, #0f6f6a 62%, transparent 72%); opacity: .5; }
+[data-theme="green"] .orb--gold { background: radial-gradient(circle at 40% 40%, #ffd166, #d08a1a 60%, transparent 72%); opacity: .45; }
+[data-theme="green"] .orb--violet { background: radial-gradient(circle at 40% 40%, #b5e05a, #4c8a1e 60%, transparent 72%); opacity: .4; }
+[data-theme="green"] #g-gold stop { stop-color: #e8c25a; }
+[data-theme="green"] #g-gold stop:last-child { stop-color: #ffe39a; }
+[data-theme="green"] #g-blue stop { stop-color: #4fe0a6; }
+[data-theme="green"] #g-blue stop:last-child { stop-color: #b5e05a; }
+[data-theme="green"] .streak { stroke: #ffe7a8; }
+[data-theme="green"] .streak--late { stroke: #c8f5dc; }
+[data-theme="green"] .stage-glow { background: radial-gradient(ellipse at 50% 50%, rgba(150,240,195,.5), rgba(80,200,140,.2) 45%, transparent 70%); }
+[data-theme="green"] .stage { background: linear-gradient(180deg, rgba(225,250,235,.26), rgba(120,220,170,.06)); border-color: rgba(205,245,222,.75); box-shadow: 0 0 24px rgba(140,230,185,.5), inset 0 -6px 18px rgba(140,230,185,.32); }
+[data-theme="green"] .shield { fill: #12432d; }
+[data-theme="green"] .brand__place { color: #d3e6da; }
+[data-theme="green"] .nav__links a.is-active { color: var(--gold); box-shadow: inset 0 1px 0 rgba(255,255,255,.45), inset 0 -2px 0 var(--gold); }
+[data-theme="green"] .kicker__line { background: linear-gradient(90deg, #e8c25a, rgba(232,194,90,.2)); }
+[data-theme="green"] .btn-gold, [data-theme="green"] .tab.is-active { background: linear-gradient(180deg, #f3d478, #cea845); color: #1b1600; }
+[data-theme="green"] .btn-gold { box-shadow: inset 0 1px 0 rgba(255,255,255,.7), 0 10px 30px rgba(206,168,69,.4); }
+[data-theme="green"] .laurel path + path { fill: rgba(232,194,90,.35); }
+
+/* glass tints: mint and gold instead of blue and pink */
+[data-theme="green"] .glass-clear, [data-theme="green"] .btn-clear {
+  box-shadow: inset 0 2px 1px rgba(255,255,255,.75), inset 0 -2px 2px rgba(255,255,255,.3), inset 3px 0 8px rgba(130,235,185,.45), inset -3px 0 8px rgba(240,210,120,.38), inset 0 0 16px rgba(200,245,220,.2);
+}
+[data-theme="green"] .glass-frost::before, [data-theme="green"] .glass-clear::before {
+  background: linear-gradient(135deg, rgba(255,255,255,.85), rgba(255,255,255,.1) 36%, rgba(255,255,255,.04) 64%, rgba(150,235,195,.6));
+}
+[data-theme="green"] .hero .glass-clear, [data-theme="green"] .hero .btn-clear { box-shadow: none; }
+[data-theme="green"] .hero__copy p, [data-theme="green"] .hero__stat, [data-theme="green"] .pill,
+[data-theme="green"] .hero .btn-clear, [data-theme="green"] .nav .brand, [data-theme="green"] .nav__links a { text-shadow: 0 2px 14px rgba(1,12,7,.75); }
+[data-theme="green"] .btn-clear .play path { fill: #0d3a26; }
+
+/* sections */
+[data-theme="green"] .about { background: linear-gradient(180deg, #0a1d14 0%, #072a1c 100%); }
+[data-theme="green"] .pillars { background: linear-gradient(180deg, #072a1c 0%, #0b3322 100%); }
+[data-theme="green"] .campus { background: linear-gradient(180deg, #0b3322 0%, #072a1c 100%); }
+[data-theme="green"] .smart { background: linear-gradient(180deg, #072a1c 0%, #06231a 100%); }
+[data-theme="green"] .admissions { background: linear-gradient(180deg, #06231a 0%, #041710 100%); }
+[data-theme="green"] .footer { background: #02100a; }
+[data-theme="green"] .footer__demo { color: #8fb09d; }
+[data-theme="green"] .video-frame video { background: #072a1c; }
+[data-theme="green"] .video-toggle { background: rgba(3,18,12,.45); }
+[data-theme="green"] .windows span.off { background: #24453a; }
+[data-theme="green"] .phone { background: #06190f; }
+[data-theme="green"] .phone__screen { background: linear-gradient(180deg, #f6fbf8, #e7f2ec); color: #0f2a1d; }
+[data-theme="green"] .phone__card strong { color: #0f2a1d; }
+[data-theme="green"] .phone__card, [data-theme="green"] .phone__hello { color: #4a6656; }
+[data-theme="green"] .phone__card--gold { background: linear-gradient(180deg, #f7e2a4, #ecc965); color: #4d3c00; }
+[data-theme="green"] .phone__card--gold strong { color: #2a2000; }
+[data-theme="green"] .steps__n { box-shadow: inset 0 0 0 1.5px rgba(232,194,90,.7); }
+[data-theme="green"] .field select option { color: #0f2a1d; }
+[data-theme="green"] .field input:focus, [data-theme="green"] .field select:focus { box-shadow: 0 0 0 3px rgba(232,194,90,.25); }
