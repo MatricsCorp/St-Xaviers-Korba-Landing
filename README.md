@@ -21,6 +21,22 @@ A home page concept for St. Xavier's Public School, Korba, made by **Matrics Cor
 
 The strip at the top of the page has a switch between the two. The green theme is a set of overrides at the end of `assets/css/style.css`, plus a green-graded copy of the campus render (`assets/img/campus-night-green.webp`).
 
+## Second design: Campus in Motion
+
+`campus-in-motion/index.html` is a second, separate home page design in Xavier green and gold. Once GitHub Pages is on, it opens at `https://matricscorp.github.io/St-Xaviers-Korba-Landing/campus-in-motion/`.
+
+1. **Hero:** "Campus in Motion", with Xaverians in the school uniform walking past the proposed new building, a slanted collage of athletics, robotics, music and painting, five number cards and the "Xavier's Campus Beat" news strip.
+2. **Academics & Labs**
+3. **Sports & Track: Building Champions** (the two figures are marked as samples)
+4. **Kathak, Arts & ASTHETIKA e-Magazine**
+5. **Admissions Open, 2026-27:** Nursery to IX & XI, four steps (marked as a sample), prospectus and enrol buttons. The buttons go nowhere in this demo.
+6. **Campus Life: At I.T.I. Rampur, Korba:** a photo grid.
+7. **Footer:** the school's office address, phone and email as listed on stxavierskorba.com.
+
+Files: `campus-in-motion/index.html`, `campus-in-motion/style.css` and the pictures in `campus-in-motion/img/`. Fonts: Inter and Cormorant Garamond from Google Fonts.
+
+The hero photo and most section photos are AI-generated samples. The building in the hero is the proposed design, not the present building. All of them are to be replaced with the school's own photos, taken with permission.
+
 ## Run it
 
 No build step. Open `index.html` in a browser, or serve the folder:
